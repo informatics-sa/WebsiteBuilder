@@ -353,7 +353,7 @@ function updateDateBadges() {
 
     function parseDate(dateStr) {
         if (!dateStr) return null;
-        const match = /^(\d{4})\/(\d{1,2})\/(\d{1,2})$/.exec(dateStr.trim());
+        const match = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(dateStr.trim());
         if (!match) return null;
 
         const year = Number(match[1]);
